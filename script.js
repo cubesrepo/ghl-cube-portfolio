@@ -115,52 +115,6 @@ const PROJECT_DATA = {
         image: "assets/images/zap4.png"
     },
 
-    /* --- API PROJECTS (template — uncomment & fill in when ready) --------- */
-//  9: {
-//    category: "Postman · Newman · REST",
-//    title: "Banking API Test Collection",
-//    overview: `A Postman collection covering BPI REST API endpoints, built to run in CI
-// instead of being triggered by hand before every release.`,
-//    problem: `Manually clicking through Postman requests before each release is slow and
-// easy to skip, and there was no shared, versioned source of truth for what "passing"
-// looks like across environments.`,
-//    solution: `The collection covers OAuth2 token generation, account balance queries,
-// transaction history, and fund transfer initiation, with environment-specific variable
-// sets for dev/staging/prod. Newman CLI runs the collection in the pipeline and outputs
-// an HTML report attached to each build.`,
-//    tools: ["Postman", "Newman", "REST API", "OAuth2", "JSON Schema", "GitHub Actions", "HTML Reporter"],
-//    video: "https://www.youtube.com/embed/dQw4w9WgXcQ",  // ✏️ Replace
-//    image: "assets/images/proj-api-1.jpg"  // ✏️ Replace
-//  },
-//  10: {
-//    category: "Python · requests · pytest",
-//    title: "Automated API Regression",
-//    overview: `A Python-based regression suite for REST endpoints, used to catch breaking
-// changes before they reach QA.`,
-//    problem: `Regression testing REST endpoints by hand doesn't scale once the number of
-// endpoints and edge cases grows past what one person can rerun for every change.`,
-//    solution: `Built with requests and pytest, the suite validates response status codes,
-// response body schema (via jsonschema), header checks, and latency assertions.
-// Parameterized tests cover happy paths, edge cases, and error responses, with
-// pytest-html generating a report per run and results linked back to Jira.`,
-//    tools: ["Python", "requests", "pytest", "jsonschema", "pytest-html", "Git", "Jira"],
-//    video: "https://www.youtube.com/embed/dQw4w9WgXcQ",  // ✏️ Replace
-//    image: "assets/images/proj-api-2.jpg"  // ✏️ Replace
-//  },
-//  11: {
-//    category: "Charles Proxy · API Mocking · Mobile",
-//    title: "Mobile API Interception Tests",
-//    overview: `A Charles Proxy workflow for testing how the BPI Mobile App behaves when
-// the API doesn't respond the way it's supposed to.`,
-//    problem: `Error-state UI behavior — timeouts, malformed payloads, 4xx/5xx responses —
-// is hard to reproduce naturally, but still needs to be verified before release.`,
-//    solution: `Charles Proxy intercepts and modifies HTTP/HTTPS traffic from the app in
-// real time. Breakpoints and rewrite rules inject custom error responses to confirm the
-// app degrades gracefully instead of crashing or showing a blank state.`,
-//    tools: ["Charles Proxy", "iOS/Android Emulator", "SSL Proxying", "Breakpoints", "Rewrite Rules", "Map Local"],
-//    video: "https://www.youtube.com/embed/dQw4w9WgXcQ",  // ✏️ Replace
-//    image: "assets/images/proj-api-3.jpg"  // ✏️ Replace
-//  }
 };
 
 /* -----------------------------------------------------------
