@@ -1,0 +1,586 @@
+<!--
+2. Export your workflows (important)
+
+n8n lets you export workflows as JSON.
+
+Open workflow → menu (⋯) → “Download”
+Save it in a GitHub repo
+Add a README explaining:
+what it does
+tools used (Google Sheets, APIs, etc.)
+how to run it locally
+
+This shows “real work,” not just screenshots.
+
+3. Host a public version (best upgrade)
+
+If you want recruiters to actually try it:
+
+Deploy n8n using:
+Railway
+Render
+DigitalOcean
+VPS (cheap Linux server)
+
+Then:
+
+expose a webhook URL
+let people trigger your automation
+
+Example:
+
+“Submit form → n8n saves data to Google Sheets + sends email”
+
+That’s very portfolio-friendly.
+
+4. Turn workflows into “case studies”
+
+Instead of just showing automation, explain it like a project:
+
+Format:
+
+Problem (what you solved)
+Solution (n8n workflow)
+Tools used
+Result (time saved, automation done)
+Screenshot / video
+
+This is what makes it look professional.
+-->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8"/>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <title>Cube — Automation Portfolio</title>
+    <link rel="stylesheet" href="style.css"/>
+    <link rel="preconnect" href="https://fonts.googleapis.com"/>
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;0,9..40,600;1,9..40,300&display=swap"
+          rel="stylesheet"/>
+</head>
+<body>
+
+<!-- ============================================================
+     NAVIGATION — About removed
+============================================================ -->
+<nav id="navbar">
+    <div class="nav-inner">
+        <!-- ✏️ Edit your initials/name here -->
+        <a href="#home" class="nav-logo">CUBE<span class="dot">.</span></a>
+
+        <button class="nav-toggle" id="navToggle" aria-label="Toggle menu">
+            <span></span><span></span>
+        </button>
+
+        <ul class="nav-links" id="navLinks">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#certifications">Certifications</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </div>
+</nav>
+
+<!-- ============================================================
+     HERO + ABOUT (merged, split layout)
+     Left: profile photo · name · title · intro · buttons
+     Right: short bio + contact details
+============================================================ -->
+<section id="home" class="hero">
+    <div class="hero-content">
+
+        <!-- LEFT COLUMN -->
+        <div class="hero-left">
+            <div class="profile-pic-wrapper">
+                <!-- ✏️ Replace src with your photo -->
+                <img src="assets/images/profile.jpeg" alt="Profile photo" class="profile-pic"/>
+            </div>
+
+            <div class="hero-text">
+                <!-- ✏️ Edit your name -->
+                <h1 class="hero-name"><em>Leonard Cube</em></h1>
+                <p class="hero-eyebrow">AI Automation Engineer</p>
+
+                <!-- ✏️ Edit your intro sentence -->
+                <p class="hero-intro">
+                    I help <strong>startups and growing businesses </strong> eliminate repetitive work and scale their
+                    operations through
+                    <strong>AI-powered workflow automation using n8n, Make, and LLM integrations</strong>, and making
+                    sure every pipeline runs reliably before it touches real clients.
+                </p>
+
+                <div class="hero-actions">
+                    <!-- ✏️ Replace href with your actual CV file path -->
+                    <a href="assets/cv/Cube_Leonard_CV.pdf" download class="btn btn-primary">
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                             stroke-width="2">
+                            <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/>
+                            <polyline points="7 10 12 15 17 10"/>
+                            <line x1="12" y1="15" x2="12" y2="3"/>
+                        </svg>
+                        Download CV
+                    </a>
+                    <a href="#contact" class="btn btn-outline">Contact Me</a>
+                </div>
+            </div>
+        </div>
+
+        <!-- RIGHT COLUMN: About + contact details -->
+        <div class="hero-right">
+            <div class="hero-about-label">About</div>
+
+            <!-- ✏️ Edit your bio -->
+            <div class="hero-bio">
+                <p>
+                    AI Automation Engineer with a background in QA and 2+ years of experience building reliable systems
+                    — now focused on designing intelligent workflows that reduce manual effort and accelerate business
+                    operations.
+                </p>
+                <p>
+                    Skilled in <strong>AI workflow automation (n8n, Zapier)</strong>, LLM integration (<strong>Groq,
+                    OpenAI, Gemini</strong>), and API orchestration (<strong>REST, Webhooks, Google Workspace</strong>).
+                    Experienced in connecting tools like <strong>Slack, Trello, Notion, and CRMs</strong>.
+                    into fully automated, end-to-end pipelines.
+                </p>
+            </div>
+
+            <!-- ✏️ Edit contact details -->
+            <div class="hero-details">
+                <div class="detail-item">
+                    <span class="detail-label">Email</span>
+                    <a href="mailto:leonardcube9@gmail.com" class="detail-value">leonardcube9@gmail.com</a>
+                </div>
+                <div class="detail-item">
+                    <span class="detail-label">Phone</span>
+                    <a href="tel:+639568811212" class="detail-value">+63 956 881 1212</a>
+                </div>
+                <div class="detail-item">
+                    <span class="detail-label">LinkedIn</span>
+                    <a href="https://www.linkedin.com/in/leonard-cube/" target="_blank" class="detail-value">linkedin.com/in/leonard-cube</a>
+                </div>
+                <div class="detail-item">
+                    <span class="detail-label">Location</span>
+                    <span class="detail-value">Metro Manila, Philippines</span>
+                </div>
+                <div class="detail-item">
+                    <span class="detail-label">Time Zone</span>
+                    <span class="detail-value">UTC+8 (PST)</span>
+                </div>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+<!-- ============================================================
+     PROJECTS — 3-per-row desktop, 2 tablet, 1 mobile
+============================================================ -->
+<section id="projects" class="section projects-section">
+    <div class="container">
+        <div class="section-label">01 — Projects</div>
+        <h2 class="section-title">Selected Work</h2>
+
+
+        <!-- CATEGORY: N8N -->
+        <div class="project-category">
+            <h3 class="category-title">
+                <span class="category-icon">◆</span> n8n Projects
+            </h3>
+            <div class="projects-grid">
+
+                <div class="project-card" data-project="1">
+                    <div class="card-thumbnail">
+                        <img src="assets/images/n8n1.png" alt="AI Business Optimization System"/>
+                        <div class="card-overlay"><span class="card-cta">View Details →</span></div>
+                    </div>
+                    <div class="card-body">
+                        <span class="card-tag">AI-powered</span>
+                        <h4 class="card-title">AI Business Optimization System</h4>
+                        <p class="card-excerpt">
+                            Automated business audit workflow combining AI analysis with multi-channel outputs. Runs a
+                            website audit, processes with Groq AI, and delivers structured reports via Google Docs and
+                            email.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="project-card" data-project="2">
+                    <div class="card-thumbnail">
+                        <img src="assets/images/n8n2.png" alt="AI Lead Assistant Automation"/>
+                        <div class="card-overlay"><span class="card-cta">View Details →</span></div>
+                    </div>
+                    <div class="card-body">
+                        <span class="card-tag">AI-powered</span>
+                        <h4 class="card-title">AI Lead Assistant Automation</h4>
+                        <p class="card-excerpt">
+                            Automated lead capture and qualification workflows including AI-driven screening, contextual
+                            responses, and routing of inbound leads to the right channel.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="project-card" data-project="3">
+                    <div class="card-thumbnail">
+                        <img src="assets/images/n8n3.png" alt="AI Chat to Task Creator"/>
+                        <div class="card-overlay"><span class="card-cta">View Details →</span></div>
+                    </div>
+                    <div class="card-body">
+                        <span class="card-tag">AI-powered</span>
+                        <h4 class="card-title">AI Chat → Task Creator</h4>
+                        <p class="card-excerpt">
+                            Automated task-creation workflows including AI parsing of chat input, task generation across
+                            Trello and Google Sheets, and Slack notifications.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="project-card" data-project="4">
+                    <div class="card-thumbnail">
+                        <img src="assets/images/n8n4.png" alt="Scheduled Reporting Pipeline"/>
+                        <div class="card-overlay">
+                            <span class="card-cta">View Details →</span>
+                        </div>
+                    </div>
+
+                    <div class="card-body">
+                        <span class="card-tag">AI-powered</span>
+                        <h4 class="card-title">Scheduled Reporting Pipeline</h4>
+                        <p class="card-excerpt">
+                            Automated reporting workflows including scheduled Meta Ads data pulls, AI-generated
+                            performance summaries, and report delivery straight to Gmail.
+                        </p>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+
+        <!-- CATEGORY: ZAPIER -->
+        <div class="project-category">
+            <h3 class="category-title">
+                <span class="category-icon">◆</span> Zapier Projects
+            </h3>
+            <div class="projects-grid">
+
+                <div class="project-card" data-project="5">
+                    <div class="card-thumbnail">
+                        <img src="assets/images/zap1.png" alt="Social Media Content Repurposing Engine"/>
+                        <div class="card-overlay"><span class="card-cta">View Details →</span></div>
+                    </div>
+                    <div class="card-body">
+                        <span class="card-tag">Zapier Automation</span>
+                        <h4 class="card-title">Social Media Content Repurposing Engine</h4>
+                        <p class="card-excerpt">
+                            Automated content repurposing workflows including blog and raw-text ingestion, AI-generated
+                            platform copy via Groq, and multi-channel publishing across Facebook, Instagram, LinkedIn,
+                            and TikTok.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="project-card" data-project="6">
+                    <div class="card-thumbnail">
+                        <img src="assets/images/zap2.png" alt="Automated Invoice & Payment Follow-Up System"/>
+                        <div class="card-overlay"><span class="card-cta">View Details →</span></div>
+                    </div>
+                    <div class="card-body">
+                        <span class="card-tag">Zapier Automation</span>
+                        <h4 class="card-title">Automated Invoice & Payment Follow-Up System</h4>
+                        <p class="card-excerpt">
+                            Automation of invoice tracking workflows including Google Sheets monitoring, Gmail follow-up
+                            reminders, and Slack escalation alerts for overdue payments.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="project-card" data-project="7">
+                    <div class="card-thumbnail">
+                        <img src="assets/images/zap3.png" alt="AI Customer Support Triage Bot"/>
+                        <div class="card-overlay"><span class="card-cta">View Details →</span></div>
+                    </div>
+                    <div class="card-body">
+                        <span class="card-tag">AI-powered</span>
+                        <h4 class="card-title">AI Customer Support Triage Bot</h4>
+                        <p class="card-excerpt">
+                            Automated email triage workflows including AI-based classification into Billing, Deadline,
+                            Complaint, Inquiry, and General categories, tailored Gmail draft generation, and status
+                            logging to Google Sheets.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="project-card" data-project="8">
+                    <div class="card-thumbnail">
+                        <img src="assets/images/zap4.png" alt="Competitor Monitoring & Alert System"/>
+                        <div class="card-overlay">
+                            <span class="card-cta">View Details →</span>
+                        </div>
+                    </div>
+
+                    <div class="card-body">
+                        <span class="card-tag">Monitoring</span>
+                        <h4 class="card-title">Competitor Monitoring & Alert System</h4>
+                        <p class="card-excerpt">
+                            Automated competitor tracking workflows including scheduled data pulls, looped API checks
+                            against stored records, and Slack alerts triggered only on detected changes.
+                        </p>
+                    </div>
+                </div>
+
+
+            </div>
+        </div>
+
+
+        <!-- CATEGORY: API Projects (NEW) -->
+        <!--      <div class="project-category">-->
+        <!--        <h3 class="category-title">-->
+        <!--          <span class="category-icon">◆</span> API Projects-->
+        <!--        </h3>-->
+        <!--        <div class="projects-grid">-->
+
+        <!--          &lt;!&ndash; ✏️ API Project 1 &ndash;&gt;-->
+        <!--          <div class="project-card" data-project="7">-->
+        <!--            <div class="card-thumbnail">-->
+        <!--              <img src="assets/images/proj-api-1.jpg" alt="API Project 1" />-->
+        <!--              <div class="card-overlay"><span class="card-cta">View Details →</span></div>-->
+        <!--            </div>-->
+        <!--            <div class="card-body">-->
+        <!--              <span class="card-tag">Postman · Newman · REST</span>-->
+        <!--              <h4 class="card-title">Banking API Test Collection</h4>-->
+        <!--              <p class="card-excerpt">Postman collection for BPI REST API endpoints covering auth tokens, account queries, and fund transfer flows.</p>-->
+        <!--            </div>-->
+        <!--          </div>-->
+
+        <!--          &lt;!&ndash; ✏️ API Project 2 &ndash;&gt;-->
+        <!--          <div class="project-card" data-project="8">-->
+        <!--            <div class="card-thumbnail">-->
+        <!--              <img src="assets/images/proj-api-2.jpg" alt="API Project 2" />-->
+        <!--              <div class="card-overlay"><span class="card-cta">View Details →</span></div>-->
+        <!--            </div>-->
+        <!--            <div class="card-body">-->
+        <!--              <span class="card-tag">Python · requests · pytest</span>-->
+        <!--              <h4 class="card-title">Automated API Regression</h4>-->
+        <!--              <p class="card-excerpt">Python-based API test framework using requests library and pytest for response validation and schema checks.</p>-->
+        <!--            </div>-->
+        <!--          </div>-->
+
+        <!--          &lt;!&ndash; ✏️ API Project 3 &ndash;&gt;-->
+        <!--          <div class="project-card" data-project="9">-->
+        <!--            <div class="card-thumbnail">-->
+        <!--              <img src="assets/images/proj-api-3.jpg" alt="API Project 3" />-->
+        <!--              <div class="card-overlay"><span class="card-cta">View Details →</span></div>-->
+        <!--            </div>-->
+        <!--            <div class="card-body">-->
+        <!--              <span class="card-tag">Charles Proxy · API Mocking</span>-->
+        <!--              <h4 class="card-title">Mobile API Interception Tests</h4>-->
+        <!--              <p class="card-excerpt">Charles Proxy workflow intercepting and modifying mobile app traffic to validate error states and edge cases.</p>-->
+        <!--            </div>-->
+        <!--          </div>-->
+
+    </div>
+    </div>
+    </div>
+</section>
+
+<!-- ============================================================
+     SKILLS SECTION
+============================================================ -->
+<section id="skills" class="section skills-section">
+    <div class="container">
+        <div class="section-label">02 — Skills &amp; Tools</div>
+        <h2 class="section-title">What I Work With</h2>
+
+        <div class="skills-tools-grid">
+            <div class="skills-block">
+                <h3 class="block-title">Skills</h3>
+                <div class="tags-list">
+                    <span class="tag">AI Workflow Automation</span>
+                    <span class="tag">Prompt Engineering</span>
+                    <span class="tag">LLM Integration</span>
+                    <span class="tag">AI Agent Development</span>
+                    <span class="tag">API Integration</span>
+                    <span class="tag">REST API</span>
+                    <span class="tag">Agile / Scrum</span>
+                    <span class="tag">JSON</span>
+                    <span class="tag">Webhook Automation</span>
+                </div>
+            </div>
+
+            <div class="tools-block">
+                <h3 class="block-title">Tools</h3>
+                <div class="tags-list">
+                    <span class="tag">n8n</span>
+                    <span class="tag">Zapier</span>
+                    <span class="tag">OpenAI API</span>
+                    <span class="tag">Google Gemini API</span>
+                    <span class="tag">Groq API</span>
+                    <span class="tag">Python</span>
+                    <span class="tag">JavaScript</span>
+                    <span class="tag">Git</span>
+                    <span class="tag">GitHub</span>
+                    <span class="tag">Postman</span>
+                    <span class="tag">SQL</span>
+                    <span class="tag">Google Sheets API</span>
+                    <span class="tag">Gmail API</span>
+                    <span class="tag">Slack API</span>
+                    <span class="tag">Discord Webhooks</span>
+                    <span class="tag">Webhook</span>
+                    <span class="tag">JSON</span>
+                    <span class="tag">HTTP Request</span>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ============================================================
+     CERTIFICATIONS — each item is now a clickable link
+     ✏️  Replace each href with your actual certificate URL
+============================================================ -->
+<section id="certifications" class="section certs-section">
+    <div class="container">
+        <div class="section-label">03 — Certifications</div>
+        <h2 class="section-title">Credentials</h2>
+
+        <div class="certs-list">
+
+            <a href="https://verify.skilljar.com/c/36fg4rid8smf" target="_blank" rel="noopener"
+               class="cert-item cert-link">
+                <span class="cert-year">2026</span>
+                <div class="cert-info">
+                    <h4 class="cert-title">AI Fluency: Framework & Foundations</h4>
+                    <span class="cert-issuer">Anthropic Education</span>
+                </div>
+                <span class="cert-badge">Completed ↗</span>
+            </a>
+
+            <a href="https://drive.google.com/file/d/1J0K4OI96PfdElrDKqWZk5mwl2A6p9a0p/view?usp=drive_link"
+               target="_blank" rel="noopener"
+               class="cert-item cert-link">
+                <span class="cert-year">2024</span>
+                <div class="cert-info">
+                    <h4 class="cert-title">Building AI Agents by Zapier</h4>
+                    <span class="cert-issuer">Zapier Academy</span>
+                </div>
+                <span class="cert-badge">Completed ↗</span>
+            </a>
+
+            <a href="https://drive.google.com/file/d/1L18BSwOJcTD926NTYrjFjR_1aZ04S2pr/view" target="_blank"
+               rel="noopener" class="cert-item cert-link">
+                <span class="cert-year">2024</span>
+                <div class="cert-info">
+                    <h4 class="cert-title">Six Sigma White Belt</h4>
+                    <span class="cert-issuer">Six Sigma Online; Aveta Business Institute</span>
+                </div>
+                <span class="cert-badge">Completed ↗</span>
+            </a>
+
+            <!--        <a href="https://www.udemy.com/certificate/your-cert-id-2" target="_blank" rel="noopener" class="cert-item cert-link">-->
+            <!--          <span class="cert-year">2024</span>-->
+            <!--          <div class="cert-info">-->
+            <!--            <h4 class="cert-title">Playwright with Python — Test Automation</h4>-->
+            <!--            <span class="cert-issuer">Udemy</span>-->
+            <!--          </div>-->
+            <!--          <span class="cert-badge">Completed ↗</span>-->
+            <!--        </a>-->
+
+        </div>
+    </div>
+</section>
+
+<!-- ============================================================
+     CONTACT SECTION
+============================================================ -->
+<section id="contact" class="section contact-section">
+    <div class="container">
+        <div class="section-label">04 — Contact</div>
+        <h2 class="section-title">Get In Touch</h2>
+        <p class="contact-tagline">Open to new opportunities and collaborations.</p>
+
+        <div class="contact-grid">
+            <a href="mailto:leonardcube9@gmail.com" class="contact-card">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                    <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/>
+                    <polyline points="22,6 12,13 2,6"/>
+                </svg>
+                <span class="contact-label">Email</span>
+                <span class="contact-value">leonardcube9@gmail.com</span>
+            </a>
+            <a href="https://www.linkedin.com/in/leonard-cube/" target="_blank" class="contact-card">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                    <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/>
+                    <rect x="2" y="9" width="4" height="12"/>
+                    <circle cx="4" cy="4" r="2"/>
+                </svg>
+                <span class="contact-label">LinkedIn</span>
+                <span class="contact-value">linkedin.com/in/leonard-cube</span>
+            </a>
+            <a href="tel:+639568811212" class="contact-card">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                    <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 12 19.79 19.79 0 0 1 1.61 3.4 2 2 0 0 1 3.6 1.22h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L7.91 9a16 16 0 0 0 6 6l.86-.86a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 21.5 16.92z"/>
+                </svg>
+                <span class="contact-label">Phone</span>
+                <span class="contact-value">+63 956 881 1212</span>
+            </a>
+            <div class="contact-card no-link">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                    <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/>
+                    <circle cx="12" cy="10" r="3"/>
+                </svg>
+                <span class="contact-label">Location</span>
+                <span class="contact-value">Metro Manila, PH · UTC+8</span>
+            </div>
+        </div>
+    </div>
+</section>
+
+<footer class="footer">
+    <div class="container">
+        <span>© 2025 Leonard Cube. Built with care.</span>
+        <a href="#home" class="back-top">Back to top ↑</a>
+    </div>
+</footer>
+
+<!-- PROJECT MODAL (unchanged) -->
+<div class="modal-backdrop" id="modalBackdrop">
+    <div class="modal" id="projectModal" role="dialog" aria-modal="true">
+        <button class="modal-close" id="modalClose" aria-label="Close modal">✕</button>
+        <div class="modal-inner">
+            <div class="modal-video">
+                <iframe id="modalVideo" src="" title="Project Demo" allowfullscreen></iframe>
+            </div>
+            <div class="modal-details">
+                <span class="modal-tag" id="modalTag"></span>
+                <h3 class="modal-title" id="modalTitle"></h3>
+
+                <div class="modal-section" id="modalOverviewSection">
+                    <span class="modal-section-label"><span class="modal-section-icon">◆</span>Overview</span>
+                    <p class="modal-section-text" id="modalOverview"></p>
+                </div>
+
+                <div class="modal-section" id="modalProblemSection">
+                    <span class="modal-section-label"><span class="modal-section-icon">◆</span>Problem</span>
+                    <p class="modal-section-text" id="modalProblem"></p>
+                </div>
+
+                <div class="modal-section" id="modalSolutionSection">
+                    <span class="modal-section-label"><span class="modal-section-icon">◆</span>Solution</span>
+                    <p class="modal-section-text" id="modalSolution"></p>
+                </div>
+
+                <div class="modal-section" id="modalToolsSection">
+                    <span class="modal-section-label"><span class="modal-section-icon">◆</span>Tools Used</span>
+                    <div class="modal-tools" id="modalTools"></div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
