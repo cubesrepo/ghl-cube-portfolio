@@ -33,7 +33,7 @@ const PROJECT_DATA = {
         overview: `Automated business audit workflow. Runs website performance scans, analyzes the data with Groq AI, and auto-generates structured reports delivered directly via Google Docs and email.`,
         problem: `Conducting manual technical audits and drafting comprehensive optimization reports takes hours of expert analysis per client.`,
         solution: `Conducting manual technical audits and drafting comprehensive optimization reports takes hours of expert analysis per client.`,
-        tools: ["n8n", "JavaScript", "Gemini API", "PageSpeed Insights API", "Google Docs", "Google Drive", "Gmail", "PayPal API"],
+        tools: ["n8n", "Groq API", "PageSpeed Insights API", "Google Docs", "Google Drive", "Gmail", "PayPal API", "JavaScript"],
         video: "https://www.youtube.com/embed/ntpU8IecIQ8",
         image: "assets/images/n8n1.png"
     },
@@ -44,7 +44,7 @@ const PROJECT_DATA = {
         overview: `Automated lead processing and triage workflow. Captures inbound leads, uses AI to screen and qualify inquiries, generates contextual responses, and routes qualified prospects to the correct channel.`,
         problem: `Slow lead response times and manual screening cause high-value prospects to cold off or drop out of the sales pipeline.`,
         solution: `Instantly qualifies and responds to inbound prospects 24/7, routing warm leads directly to sales teams without manual intervention.`,
-        tools: ["n8n", "JavaScript", "Groq API", "Google Sheets", "Webhooks"],
+        tools: ["n8n","Google Sheets", "Groq API", "Slack", "JavaScript"],
         video: "https://www.youtube.com/embed/o5isxY0qA5I",
         image: "assets/images/n8n2.png"
     },
@@ -55,7 +55,7 @@ const PROJECT_DATA = {
         overview: `Automated task extraction and management workflow. Parses conversational text inputs via AI to automatically construct structured tasks in Trello and Google Sheets while sending confirmation updates to Slack.`,
         problem: `Key action items discussed during casual chat conversations often get forgotten or require tedious manual input into project boards.`,
         solution: `Key action items discussed during casual chat conversations often get forgotten or require tedious manual input into project boards.`,
-        tools: ["n8n", "Groq API", "Slack", "Trello", "Google Sheets"],
+        tools: ["n8n", "Google Sheets", "Groq API", "Slack", "Trello", "JavaScript"],
         video: "https://www.youtube.com/embed/dkRrCdAiP0U",
         image: "assets/images/n8n3.png"
     },
@@ -66,7 +66,7 @@ const PROJECT_DATA = {
         overview: `Automated analytics synthesis workflow. Periodically pulls performance metrics from Meta Ads, leverages AI to write clear summaries, and sends reports straight to your Gmail inbox.`,
         problem: `Marketers waste hours pulling ad data and writing manual weekly updates for clients and stakeholders.`,
         solution: `Delivers hands-free ad performance insights straight to inbox on a set schedule, eliminating manual data aggregation entirely.`,
-        tools: ["n8n", "Groq API", "Gmail", "Cron/Schedule Trigger"],
+        tools: ["n8n","Google Sheets", "Gmail", "Groq API", "JavaScript"],
         video: "https://www.youtube.com/embed/Iv6b9qoTXfc",
         image: "assets/images/n8n4.png"
     },
@@ -77,7 +77,7 @@ const PROJECT_DATA = {
         overview: `Automated multi-channel content repurposing workflow. Ingests blogs and raw text, uses Groq AI to generate platform-tailored copy, and automatically publishes posts across Facebook, Instagram, LinkedIn, and TikTok.`,
         problem: `Automated multi-channel content repurposing workflow. Ingests blogs and raw text, uses Groq AI to generate platform-tailored copy, and automatically publishes posts across Facebook, Instagram, LinkedIn, and TikTok.`,
         solution: `Cuts social media creation and distribution time from hours to seconds by turning raw text into ready-to-publish posts across four platforms at once.`,
-        tools: ["Zapier", "Tally", "Google Drive", "Groq API", "JavaScript", "JSON", "Webhooks"],
+        tools: ["Zapier", "Tally", "Slack", "Google Drive", "Groq API", "JavaScript"],
         video: "https://www.youtube.com/embed/iPrf-nQ79RM",
         image: "assets/images/zap1.png"
     },
@@ -99,7 +99,7 @@ const PROJECT_DATA = {
         overview: `Automated email classification and response workflow. Uses AI to organize incoming support emails into billing, complaint, or inquiry categories, generates contextual Gmail drafts, and logs ticket statuses to Google Sheets.`,
         problem: `Support teams get overwhelmed by raw inbox volume, wasting valuable time reading and sorting emails before drafting basic responses.`,
         solution: `Speeds up support response times by pre-sorting inbox chaos and auto-generating tailored email drafts ready for instant team review.`,
-        tools: ["Zapier", "Gmail", "Code by Zapier", "Webhooks by Zapier", "Paths by Zapier", "Google Sheets", "AI/LLM API"],
+        tools: ["Zapier", "Google Sheets", "Gmail", "Groq API", "JavaScript"],
         video: "https://www.youtube.com/embed/n71A6o4f720",
         image: "assets/images/zap3.png"
     },
@@ -110,7 +110,7 @@ const PROJECT_DATA = {
         overview: `Overview: Automated competitive intelligence tracking workflow. Runs scheduled API checks against stored historical records and triggers real-time alerts only when actual website or pricing changes occur.`,
         problem: `Manually tracking competitor updates is tedious, and constant checking creates alert fatigue when nothing meaningful has changed.`,
         solution: `Delivers hands-free competitive intelligence by filtering out noise and notifying your team on Slack only when genuine market changes occur.`,
-        tools: ["Zapier", "Schedule by Zapier", "Google Sheets", "Code by Zapier", "Looping by Zapier", "Webhooks by Zapier", "Filter by Zapier", "Slack"],
+        tools: ["Zapier", "Google Sheets", "Groq API", "Slack", "JavaScript"],
         video: "https://www.youtube.com/embed/Ae0f-x8tKHg",
         image: "assets/images/zap4.png"
     },
